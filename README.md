@@ -38,22 +38,22 @@ Total: **1,131,795** lines of code across **110** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 26,379 · **Forks**: 551 · **Open issues**: 766 · **Contributors**: 455
+- **Stars**: 26,422 · **Forks**: 558 · **Open issues**: 768 · **Contributors**: 455
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 182 · **Open PRs**: 55 · **Closed issues**: 528 · **Open issues**: 238 · **Commits**: 15989
+- **Releases**: 54 · **Merged PRs**: 182 · **Open PRs**: 55 · **Closed issues**: 528 · **Open issues**: 240 · **Commits**: 15989
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 7 | 0 | 3 | 10 |
-| last60d | 2026-10-07 | 1 | 16 | 16 | 2 | 6 | 59 |
-| 90d | 2026-09-07 | 2 | 17 | 18 | 9 | 7 | 97 |
-| last180d | 2026-06-09 | 3 | 28 | 30 | 19 | 23 | 267 |
-| 360d | 2025-12-11 | 5 | 43 | 34 | 33 | 35 | 392 |
-| last720d | 2024-12-16 | 10 | 81 | 42 | 88 | 69 | 576 |
+| 30d | 2026-11-09 | 0 | 1 | 8 | 0 | 5 | 10 |
+| last60d | 2026-10-10 | 1 | 16 | 16 | 2 | 8 | 59 |
+| 90d | 2026-09-10 | 2 | 17 | 19 | 9 | 9 | 97 |
+| last180d | 2026-06-12 | 3 | 28 | 31 | 19 | 25 | 267 |
+| 360d | 2025-12-14 | 5 | 43 | 35 | 33 | 37 | 392 |
+| last720d | 2024-12-19 | 10 | 81 | 43 | 88 | 71 | 576 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for difftastic lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:38:19Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:25:02Z._
