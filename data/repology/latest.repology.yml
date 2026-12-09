@@ -1,3 +1,52 @@
+- repo: aosc
+  srcname: app-utils/difftastic
+  binname: difftastic
+  visiblename: difftastic
+  version: 0.72.0
+  origversion: null
+  status: newest
+  summary: A structural diff utility that understands code syntax
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: alpine_3_20
+  subrepo: community
+  srcname: difftastic
+  binname: difftastic
+  visiblename: difftastic
+  version: 0.58.0
+  origversion: 0.58.0-r0
+  status: outdated
+  summary: Diff tool that understands syntax
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: difftastic
+  binname: difftastic
+  visiblename: difftastic
+  version: 0.62.0
+  origversion: 0.62.0-r0
+  status: outdated
+  summary: Diff tool that understands syntax
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: arch
+  subrepo: extra
+  srcname: difftastic
+  binname: difftastic
+  visiblename: difftastic
+  version: 0.72.0
+  origversion: 0.72.0-1
+  status: newest
+  summary: An experimental diff tool that compares files based on their syntax
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: difftastic
@@ -24,19 +73,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: difftastic
-  binname: difftastic
-  visiblename: difftastic
-  version: 0.58.0
-  origversion: 0.58.0-r0
-  status: outdated
-  summary: Diff tool that understands syntax
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
 - repo: alpine_3_21
   subrepo: community
   srcname: difftastic
@@ -44,19 +80,6 @@
   visiblename: difftastic
   version: 0.61.0
   origversion: 0.61.0-r0
-  status: outdated
-  summary: Diff tool that understands syntax
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: difftastic
-  binname: difftastic
-  visiblename: difftastic
-  version: 0.62.0
-  origversion: 0.62.0-r0
   status: outdated
   summary: Diff tool that understands syntax
   maintainers:
@@ -199,29 +222,6 @@
     - MIT
   categories:
     - File tools
-- repo: aosc
-  srcname: app-utils/difftastic
-  binname: difftastic
-  visiblename: difftastic
-  version: 0.72.0
-  origversion: null
-  status: newest
-  summary: A structural diff utility that understands code syntax
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: arch
-  subrepo: extra
-  srcname: difftastic
-  binname: difftastic
-  visiblename: difftastic
-  version: 0.72.0
-  origversion: 0.72.0-1
-  status: newest
-  summary: An experimental diff tool that compares files based on their syntax
-  licenses:
-    - MIT
 - repo: aur
   srcname: difftastic-git
   binname: difftastic-git
@@ -242,18 +242,6 @@
   origversion: null
   status: newest
   summary: A structural diff that understands syntax
-- repo: nix_stable_24_05
-  srcname: difftastic
-  visiblename: difftastic
-  version: 0.56.1
-  origversion: null
-  status: outdated
-  summary: A syntax-aware diff
-  maintainers:
-    - ethan@ethancedwards.com
-    - figsoda@pm.me
-  licenses:
-    - MIT
 - repo: chimera
   subrepo: user
   srcname: difftastic
@@ -367,6 +355,18 @@
     - MIT
   categories:
     - Unspecified
+- repo: pkgsrc_2026_2
+  srcname: devel/difftastic
+  binname: difftastic
+  visiblename: devel/difftastic
+  version: 0.69.0
+  origversion: null
+  status: outdated
+  summary: Syntax-aware diffing tool
+  maintainers:
+    - bsiegert@netbsd.org
+  categories:
+    - devel
 - repo: fedora_40
   subrepo: release
   srcname: rust-difftastic
@@ -416,22 +416,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: rust-difftastic
-  binnames:
-    - difftastic
-    - rust-difftastic-debuginfo
-    - rust-difftastic-debugsource
-  visiblename: rust-difftastic
-  version: 0.67.0
-  origversion: 0.67.0-1.fc42
-  status: outdated
-  summary: Structural diff that understands syntax
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: rust-difftastic
   binnames:
@@ -447,7 +431,7 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_43
+- repo: fedora_42
   subrepo: updates
   srcname: rust-difftastic
   binnames:
@@ -455,8 +439,8 @@
     - rust-difftastic-debuginfo
     - rust-difftastic-debugsource
   visiblename: rust-difftastic
-  version: 0.69.0
-  origversion: 0.69.0-1.fc43
+  version: 0.67.0
+  origversion: 0.67.0-1.fc42
   status: outdated
   summary: Structural diff that understands syntax
   licenses:
@@ -474,6 +458,22 @@
   version: 0.63.0
   origversion: 0.63.0-5.fc43
   status: legacy
+  summary: Structural diff that understands syntax
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: updates
+  srcname: rust-difftastic
+  binnames:
+    - difftastic
+    - rust-difftastic-debuginfo
+    - rust-difftastic-debugsource
+  visiblename: rust-difftastic
+  version: 0.69.0
+  origversion: 0.69.0-1.fc43
+  status: outdated
   summary: Structural diff that understands syntax
   licenses:
     - MIT
@@ -847,6 +847,18 @@
   summary: A structural diff that understands syntax (mingw-w64) (Documentation)
   licenses:
     - spdx:MIT
+- repo: nix_stable_24_05
+  srcname: difftastic
+  visiblename: difftastic
+  version: 0.56.1
+  origversion: null
+  status: outdated
+  summary: A syntax-aware diff
+  maintainers:
+    - ethan@ethancedwards.com
+    - figsoda@pm.me
+  licenses:
+    - MIT
 - repo: nix_stable_24_11
   srcname: difftastic
   visiblename: difftastic
@@ -955,18 +967,6 @@
     - Apache-2.0 AND MIT
   categories:
     - Unspecified
-- repo: pkgsrc_2026_2
-  srcname: devel/difftastic
-  binname: difftastic
-  visiblename: devel/difftastic
-  version: 0.69.0
-  origversion: null
-  status: outdated
-  summary: Syntax-aware diffing tool
-  maintainers:
-    - bsiegert@netbsd.org
-  categories:
-    - devel
 - repo: pkgsrc_2026_3
   srcname: devel/difftastic
   binname: difftastic
