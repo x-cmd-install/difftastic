@@ -38,22 +38,22 @@ x install difftastic
 
 ## 流行度
 
-- **Star**: 26,424 · **Fork**: 560 · **开放 issue**: 768 · **贡献者**: 455
+- **Star**: 26,427 · **Fork**: 562 · **开放 issue**: 768 · **贡献者**: 455
 
 ## 累计统计
 
-- **发布数**: 54 · **已合并 PR**: 182 · **开放 PR**: 55 · **已关闭 issue**: 528 · **开放 issue**: 240 · **提交数**: 15989
+- **发布数**: 54 · **已合并 PR**: 182 · **开放 PR**: 56 · **已关闭 issue**: 528 · **开放 issue**: 240 · **提交数**: 15989
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 1 | 8 | 0 | 5 | 10 |
-| last60d | 2026-10-11 | 1 | 16 | 16 | 2 | 8 | 59 |
-| 90d | 2026-09-11 | 2 | 17 | 19 | 9 | 9 | 97 |
-| last180d | 2026-06-13 | 3 | 28 | 31 | 19 | 25 | 267 |
-| 360d | 2025-12-15 | 5 | 43 | 35 | 33 | 37 | 392 |
-| last720d | 2024-12-20 | 10 | 81 | 43 | 88 | 71 | 576 |
+| 30d | 2026-11-11 | 0 | 1 | 9 | 0 | 4 | 10 |
+| last60d | 2026-10-12 | 1 | 16 | 15 | 2 | 8 | 59 |
+| 90d | 2026-09-12 | 2 | 17 | 20 | 7 | 9 | 97 |
+| last180d | 2026-06-14 | 3 | 28 | 31 | 19 | 25 | 267 |
+| 360d | 2025-12-16 | 5 | 43 | 36 | 33 | 37 | 392 |
+| last720d | 2024-12-21 | 10 | 81 | 44 | 88 | 71 | 537 |
 
 ## Release 资产
 
@@ -67,6 +67,20 @@ x install difftastic
 | [difft-0.72.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Wilfred/difftastic/releases/download/0.72.0/difft-0.72.0-x86_64-unknown-linux-gnu.tar.gz) | 9.6 MiB | `native/linux/x64/glibc` |
 | [difft-0.72.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Wilfred/difftastic/releases/download/0.72.0/difft-0.72.0-x86_64-unknown-linux-musl.tar.gz) | 9.7 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/difftastic) 上共有 **84** 个发行版报告此项目。**39** 个 ✅ 已是最新上游版本，**32** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.72.0` | ✅ latest |
+| Homebrew | `0.72.0` | ✅ latest |
+| Fedora rawhide | `0.69.0` | ⚠️ outdated |
+| Nix unstable | `0.72.0` | ✅ latest |
+| Void | `0.67.0` | ⚠️ outdated |
+| Alpine edge | `0.72.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.72.0` | ✅ latest |
+
 ## 改进这些数据
 
 difftastic 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `difftastic` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +90,4 @@ difftastic 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T16:05:15Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:24:37Z._
