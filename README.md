@@ -38,22 +38,22 @@ Total: **1,131,795** lines of code across **110** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 26,425 · **Forks**: 564 · **Open issues**: 768 · **Contributors**: 455
+- **Stars**: 26,435 · **Forks**: 563 · **Open issues**: 768 · **Contributors**: 455
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 182 · **Open PRs**: 58 · **Closed issues**: 528 · **Open issues**: 240 · **Commits**: 15989
+- **Releases**: 54 · **Merged PRs**: 182 · **Open PRs**: 59 · **Closed issues**: 528 · **Open issues**: 240 · **Commits**: 15989
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 11 | 0 | 4 | 10 |
-| last60d | 2026-10-13 | 1 | 16 | 16 | 2 | 8 | 59 |
-| 90d | 2026-09-13 | 2 | 17 | 22 | 7 | 9 | 97 |
-| last180d | 2026-06-15 | 3 | 28 | 32 | 19 | 23 | 267 |
-| 360d | 2025-12-17 | 5 | 42 | 38 | 33 | 37 | 392 |
-| last720d | 2024-12-22 | 9 | 81 | 46 | 88 | 71 | 531 |
+| 30d | 2026-11-13 | 0 | 0 | 11 | 0 | 4 | 5 |
+| last60d | 2026-10-14 | 1 | 4 | 16 | 2 | 8 | 28 |
+| 90d | 2026-09-14 | 2 | 17 | 23 | 7 | 9 | 87 |
+| last180d | 2026-06-16 | 3 | 28 | 32 | 18 | 23 | 267 |
+| 360d | 2025-12-18 | 5 | 42 | 39 | 32 | 37 | 391 |
+| last720d | 2024-12-23 | 9 | 81 | 47 | 87 | 71 | 531 |
 
 ## Release assets
 
@@ -67,20 +67,6 @@ Total: **1,131,795** lines of code across **110** files in the top 5 languages.
 | [difft-0.72.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Wilfred/difftastic/releases/download/0.72.0/difft-0.72.0-x86_64-unknown-linux-gnu.tar.gz) | 9.6 MiB | `native/linux/x64/glibc` |
 | [difft-0.72.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Wilfred/difftastic/releases/download/0.72.0/difft-0.72.0-x86_64-unknown-linux-musl.tar.gz) | 9.7 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **84** distros on [repology.org](https://repology.org/project/difftastic). **39** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.72.0` | ✅ latest |
-| Homebrew | `0.72.0` | ✅ latest |
-| Fedora rawhide | `0.69.0` | ⚠️ outdated |
-| Nix unstable | `0.72.0` | ✅ latest |
-| Void | `0.67.0` | ⚠️ outdated |
-| Alpine edge | `0.72.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.72.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for difftastic lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `difftastic` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +76,4 @@ Install metadata for difftastic lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:42:22Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:37:20Z._
