@@ -14,14 +14,14 @@ x install difftastic
 
 ## Code insight
 
-Total: **1,131,795** lines of code across **110** files in the top 5 languages.
+Total: **1,131,936** lines of code across **110** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Cpp | 1,035,078 | 50,722 | 86,639 | 4 |
 | OCaml | 29,188 | 2,108 | 1,615 | 8 |
 | Json | 21,493 | 0 | 1 | 17 |
-| Rust | 18,525 | 911 | 2,167 | 58 |
+| Rust | 18,595 | 911 | 2,173 | 58 |
 | Elisp | 6,604 | 1,029 | 874 | 23 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,131,795** lines of code across **110** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.72.0` (2026-10-29)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-28
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 26,432 · **Forks**: 576 · **Open issues**: 771 · **Contributors**: 455
+- **Stars**: 26,437 · **Forks**: 576 · **Open issues**: 771 · **Contributors**: 456
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 183 · **Open PRs**: 62 · **Closed issues**: 529 · **Open issues**: 242 · **Commits**: 15990
+- **Releases**: 54 · **Merged PRs**: 185 · **Open PRs**: 57 · **Closed issues**: 529 · **Open issues**: 242 · **Commits**: 15998
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 1 | 12 | 1 | 5 | 1 |
-| last60d | 2026-10-28 | 1 | 5 | 18 | 1 | 9 | 12 |
-| 90d | 2026-09-28 | 1 | 17 | 27 | 6 | 11 | 82 |
-| last180d | 2026-06-30 | 3 | 29 | 36 | 17 | 21 | 262 |
-| 360d | 2026-01-01 | 5 | 42 | 42 | 33 | 38 | 383 |
-| last720d | 2025-01-06 | 9 | 81 | 50 | 85 | 72 | 515 |
+| 30d | 2026-11-28 | 0 | 3 | 7 | 1 | 5 | 11 |
+| last60d | 2026-10-29 | 1 | 5 | 12 | 1 | 8 | 22 |
+| 90d | 2026-09-29 | 1 | 19 | 22 | 6 | 11 | 92 |
+| last180d | 2026-07-01 | 3 | 31 | 31 | 17 | 21 | 272 |
+| 360d | 2026-01-02 | 5 | 43 | 37 | 33 | 38 | 393 |
+| last720d | 2025-01-07 | 9 | 83 | 45 | 84 | 72 | 523 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for difftastic lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:45:08Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:26:00Z._
